@@ -1,0 +1,11 @@
+git config --global user.name yourname
+git config --global user.email yourEmail
+
+git init -- into your project dir
+
+git add .
+git commit -m "Your commit"
+
+git remote add origin your_repo_url
+
+git push origin master/main
